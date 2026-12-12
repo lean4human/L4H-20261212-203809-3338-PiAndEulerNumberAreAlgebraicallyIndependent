@@ -24,6 +24,30 @@
           "value": "该目标覆盖两常数之间的所有有理系数多项式关系。若命题被否证，则存在一个在这对常数处取零的非零多项式。"
         }
       },
+      "review": {
+        "boundary_cases": "The zero polynomial is excluded from the nonvanishing test. Nonzero constants, polynomials in one variable and mixed terms are all covered.",
+        "correspondence": {
+          "conclusion": "Every nonzero rational polynomial in two indeterminates must have nonzero value at the specified pair. A disproof would imply the existence of a nonzero rational polynomial with zero value at the pair.",
+          "correspondence": "Taking the difference of two polynomials identifies injectivity with a zero kernel. The automorphism that interchanges the two indeterminates transports evaluation between the two orders used in the manuscript and Lean.",
+          "definitions": "Algebraic independence is injectivity of the algebra homomorphism that evaluates multivariable polynomials. The two indices of the Lean vector give the two indeterminates.",
+          "hypotheses": "The proposition uses the usual circle constant and the real exponential at one. Its coefficient field is Q and its evaluation field is R. It has no additional hypotheses.",
+          "reviewer": "site-review-e32l9IGcgjbAhln1G0oszP-CEH7my2j0V3OVQxo_-Fo",
+          "scope": "This is the unconditional question for the single fixed pair. It includes every finite polynomial with rational coefficients and every degree.",
+          "source_statement": "The fixed Formal Conjectures question asks whether e and pi are algebraically independent. Its declaration fixes the rational base and the two real values."
+        },
+        "dependencies": "The target imports Mathlib and uses its algebraic independence predicate, rational algebra structure on the reals and real constants. The remote Formal Conjectures declaration supplies the source statement.",
+        "domains": "The real evaluation followed by the injective inclusion into the complex field is complex evaluation at the same two values. Clearing denominators equates the rational and integer formulations. A finite Galois product also reduces a relation with algebraic coefficients to one with rational coefficients.",
+        "evidence": {
+          "audit_sha256": "6be265ed3672fde3cecd44be38ccc9337d5ae38a5d3be906a207e5243bbdb11e",
+          "owner_pull_request": 1,
+          "proposal_sha256": "60ed414dc4a780af9675f259bb4c2a7efe02e5def48bfbaba5a20ed6df66eea2"
+        },
+        "nonvacuity": "The pair is fixed and the polynomial ring contains nonzero elements, for example the constant one and each of the two indeterminates. A single vanishing nonzero polynomial would settle the negative direction.",
+        "preparer": "site-publication-7c95564c152599db24f3bbb1c526c17e681ab9d0",
+        "reviewer": "site-review-e32l9IGcgjbAhln1G0oszP-CEH7my2j0V3OVQxo_-Fo",
+        "source_sha256": "f8ac8b6a1a567875d11ef15906195b757ff9e935d176328cccc9846c4f60545e",
+        "target_digest": "b721bb849d986b8f058726cdd04c5ecfe39779d269496da3e9a5b184f5e0b0f3"
+      },
       "source": {
         "authors": [
           "Alexander O. Gel’fond"
@@ -34,7 +58,7 @@
         "revision": "7c95564c152599db24f3bbb1c526c17e681ab9d0",
         "sha256": "f8ac8b6a1a567875d11ef15906195b757ff9e935d176328cccc9846c4f60545e"
       },
-      "state": "preparing",
+      "state": "ready",
       "target_digest": "b721bb849d986b8f058726cdd04c5ecfe39779d269496da3e9a5b184f5e0b0f3"
     }
   }
