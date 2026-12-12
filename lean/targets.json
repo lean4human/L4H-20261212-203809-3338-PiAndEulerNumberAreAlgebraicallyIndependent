@@ -9,5 +9,33 @@
   "harness_revision": "cf9d775bf15aa5f62dc9b0f89fcf0de95401c122",
   "repository": "lean4human/L4H-20261212-203809-3338-PiAndEulerNumberAreAlgebraicallyIndependent",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "reading": {
+        "en": {
+          "statement": "Are $\\pi$ and $e$ algebraically independent over $\\mathbb{Q}$? Equivalently, for every nonzero polynomial $P\\in\\mathbb{Q}[X,Y]$, does $P(\\pi,e)\\ne 0$ hold?",
+          "title": "Algebraic independence of pi and Euler’s number",
+          "value": "The target captures every rational polynomial relation between the two constants. A disproof would give a nonzero polynomial vanishing at the pair."
+        },
+        "zh": {
+          "statement": "$\\pi$ 与 $e$ 在 $\\mathbb{Q}$ 上是否代数独立？等价地，对每个非零多项式 $P\\in\\mathbb{Q}[X,Y]$，是否都有 $P(\\pi,e)\\ne 0$？",
+          "title": "π 与 e 的代数独立性",
+          "value": "该目标覆盖两常数之间的所有有理系数多项式关系。若命题被否证，则存在一个在这对常数处取零的非零多项式。"
+        }
+      },
+      "source": {
+        "authors": [
+          "Alexander O. Gel’fond"
+        ],
+        "locator": "Gel’fond’s 1934 note, page 259, the paragraph after Theorem I. Exact question in Formal Conjectures, Irrational, lines 40–44.",
+        "path": "README.md",
+        "prior_credit": "Gel’fond stated the relative transcendence claim for the two constants in 1934 and deferred the proof. The Formal Conjectures Authors recorded the modern question and its Lean statement. 格尔丰德于 1934 年明确写出两常数的相对超越性，将证明留待另刊。Formal Conjectures 作者团队记录现代问句和 Lean 陈述。",
+        "revision": "3d7c5a54398d0609aff331d141d8134746dfc5bb",
+        "sha256": "22d19dcf8058c75b0bcc45ceb59179972584d88c0fffd0a71b8815a231c5719c"
+      },
+      "state": "preparing",
+      "target_digest": "b721bb849d986b8f058726cdd04c5ecfe39779d269496da3e9a5b184f5e0b0f3"
+    }
+  }
 }
