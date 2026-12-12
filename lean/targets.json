@@ -31,8 +31,8 @@
         "locator": "Gel’fond’s 1934 note, page 259, the paragraph after Theorem I. Exact question in Formal Conjectures, Irrational, lines 40–44.",
         "path": "README.md",
         "prior_credit": "Gel’fond stated the relative transcendence claim for the two constants in 1934 and deferred the proof. The Formal Conjectures Authors recorded the modern question and its Lean statement. 格尔丰德于 1934 年明确写出两常数的相对超越性，将证明留待另刊。Formal Conjectures 作者团队记录现代问句和 Lean 陈述。",
-        "revision": "3d7c5a54398d0609aff331d141d8134746dfc5bb",
-        "sha256": "22d19dcf8058c75b0bcc45ceb59179972584d88c0fffd0a71b8815a231c5719c"
+        "revision": "7c95564c152599db24f3bbb1c526c17e681ab9d0",
+        "sha256": "f8ac8b6a1a567875d11ef15906195b757ff9e935d176328cccc9846c4f60545e"
       },
       "state": "preparing",
       "target_digest": "b721bb849d986b8f058726cdd04c5ecfe39779d269496da3e9a5b184f5e0b0f3"
