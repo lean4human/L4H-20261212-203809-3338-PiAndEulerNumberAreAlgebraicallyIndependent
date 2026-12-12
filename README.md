@@ -1,3 +1,19 @@
+# Algebraic independence of pi and Euler’s number
+
+## Original statement
+
+Are $\pi$ and $e$ algebraically independent over $\mathbb{Q}$? Equivalently, for every nonzero polynomial $P\in\mathbb{Q}[X,Y]$, does $P(\pi,e)\ne 0$ hold?
+
+## Source or original work
+
+Alexander O. Gel’fond, 1934 note, page 259, the paragraph following Theorem I. The Formal Conjectures Authors give the explicit question in Irrational, lines 40–44.
+
+## Definitions and assumptions
+
+Here $\pi$ is the circle constant and $e=\exp(1)$. Evaluate the polynomials in $\mathbb{R}$ using the usual inclusion $\mathbb{Q}\hookrightarrow\mathbb{R}$.
+
+[Portal preparation and Lean input](lean/preparation/portal-publication/README.md)
+
 # Lean4Human Proof Workspace
 
 **English** · [简体中文](#简体中文)
