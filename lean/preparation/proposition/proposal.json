@@ -1,0 +1,93 @@
+{
+  "clauses": [
+    {
+      "excerpt": "Are $\\pi$ and $e$ algebraically independent over $\\mathbb{Q}$? Equivalently, for every nonzero polynomial $P\\in\\mathbb{Q}[X,Y]$, does $P(\\pi,e)\\ne 0$ hold?",
+      "id": "statement-en",
+      "lean_fragment": "AlgebraicIndependent ℚ ![Real.exp 1, Real.pi]",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "$\\pi$ 与 $e$ 在 $\\mathbb{Q}$ 上是否代数独立？等价地，对每个非零多项式 $P\\in\\mathbb{Q}[X,Y]$，是否都有 $P(\\pi,e)\\ne 0$？",
+      "id": "statement-zh",
+      "lean_fragment": "AlgebraicIndependent ℚ ![Real.exp 1, Real.pi]",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "Here $\\pi$ is the circle constant and $e=\\exp(1)$. Evaluate the polynomials in $\\mathbb{R}$ using the usual inclusion $\\mathbb{Q}\\hookrightarrow\\mathbb{R}$.",
+      "id": "evaluation-en",
+      "lean_fragment": "ℚ ![Real.exp 1, Real.pi]",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "这里 $\\pi$ 为圆周率，$e=\\exp(1)$。在实数域 $\\mathbb{R}$ 中用通常的嵌入 $\\mathbb{Q}\\hookrightarrow\\mathbb{R}$ 对多项式求值。",
+      "id": "evaluation-zh",
+      "lean_fragment": "ℚ ![Real.exp 1, Real.pi]",
+      "source": "README.md"
+    }
+  ],
+  "environment": {
+    "lean_toolchain": "leanprover/lean4:v4.35.0",
+    "mathlib_revision": "56a005855ea17e0b0958f73ec801ae140b0a1679"
+  },
+  "kind": "open-question",
+  "producer_operation": "site-publication-7c95564c152599db24f3bbb1c526c17e681ab9d0",
+  "reading": {
+    "en": {
+      "contribution": "This entry gives both the algebraic independence and polynomial formulations of the question. Its Lean target expresses the same question as injectivity of evaluation at the two real constants.",
+      "credit": "Alexander O. Gel’fond stated the relative transcendence claim in 1934 and deferred its proof. The Formal Conjectures Authors recorded the modern question and its Lean statement.",
+      "motivation": "The separate transcendence of pi and Euler’s number leaves open whether the two constants satisfy a polynomial relation together.",
+      "statement": "Are $\\pi$ and $e$ algebraically independent over $\\mathbb{Q}$? Equivalently, for every nonzero polynomial $P\\in\\mathbb{Q}[X,Y]$, does $P(\\pi,e)\\ne 0$ hold?",
+      "title": "Algebraic independence of pi and Euler’s number"
+    },
+    "zh": {
+      "contribution": "本条目用代数独立和多项式关系两种等价方式呈现同一问题。Lean 目标将其表述为在两个实常数处求值的映射是否为单射。",
+      "credit": "亚历山大·格尔丰德于一九三四年在短文中提出两常数的相对超越性，并将证明留待另刊。Formal Conjectures 作者团队记录了现代问句及其 Lean 陈述。",
+      "motivation": "圆周率和自然常数各自都已知是超越数。两者能否共同满足某个有理系数多项式关系，仍是一个开放问题。",
+      "statement": "$\\pi$ 与 $e$ 在 $\\mathbb{Q}$ 上是否代数独立？等价地，对每个非零多项式 $P\\in\\mathbb{Q}[X,Y]$，是否都有 $P(\\pi,e)\\ne 0$？",
+      "title": "π 与 e 的代数独立性"
+    }
+  },
+  "repository": "lean4human/L4H-20261212-203809-3338-PiAndEulerNumberAreAlgebraicallyIndependent",
+  "review_scope": {
+    "boundary_cases": "The zero polynomial is excluded from the nonvanishing test. Nonzero constants, polynomials in one variable and mixed terms are all covered.",
+    "correspondence": {
+      "conclusion": "Every nonzero rational polynomial in two indeterminates must have nonzero value at the specified pair. A disproof would imply the existence of a nonzero rational polynomial with zero value at the pair.",
+      "correspondence": "Taking the difference of two polynomials identifies injectivity with a zero kernel. The automorphism that interchanges the two indeterminates transports evaluation between the two orders used in the manuscript and Lean.",
+      "definitions": "Algebraic independence is injectivity of the algebra homomorphism that evaluates multivariable polynomials. The two indices of the Lean vector give the two indeterminates.",
+      "hypotheses": "The proposition uses the usual circle constant and the real exponential at one. Its coefficient field is Q and its evaluation field is R. It has no additional hypotheses.",
+      "reviewer": "site-review-e32l9IGcgjbAhln1G0oszP-CEH7my2j0V3OVQxo_-Fo",
+      "scope": "This is the unconditional question for the single fixed pair. It includes every finite polynomial with rational coefficients and every degree.",
+      "source_statement": "The fixed Formal Conjectures question asks whether e and pi are algebraically independent. Its declaration fixes the rational base and the two real values."
+    },
+    "dependencies": "The target imports Mathlib and uses its algebraic independence predicate, rational algebra structure on the reals and real constants. The remote Formal Conjectures declaration supplies the source statement.",
+    "domains": "The real evaluation followed by the injective inclusion into the complex field is complex evaluation at the same two values. Clearing denominators equates the rational and integer formulations. A finite Galois product also reduces a relation with algebraic coefficients to one with rational coefficients.",
+    "nonvacuity": "The pair is fixed and the polynomial ring contains nonzero elements, for example the constant one and each of the two indeterminates. A single vanishing nonzero polynomial would settle the negative direction.",
+    "preparer": "site-publication-7c95564c152599db24f3bbb1c526c17e681ab9d0",
+    "reviewer": "site-review-e32l9IGcgjbAhln1G0oszP-CEH7my2j0V3OVQxo_-Fo",
+    "source_sha256": "f8ac8b6a1a567875d11ef15906195b757ff9e935d176328cccc9846c4f60545e",
+    "target_digest": "b721bb849d986b8f058726cdd04c5ecfe39779d269496da3e9a5b184f5e0b0f3"
+  },
+  "schema": "mathesis.paper-target-proposal.v1",
+  "source": {
+    "authors": [
+      "Alexander O. Gel’fond"
+    ],
+    "locator": "Gel’fond’s 1934 note, page 259, the paragraph after Theorem I. Exact question in Formal Conjectures, Irrational, lines 40–44.",
+    "path": "README.md",
+    "prior_credit": "Gel’fond stated the relative transcendence claim for the two constants in 1934 and deferred the proof. The Formal Conjectures Authors recorded the modern question and its Lean statement. 格尔丰德于 1934 年明确写出两常数的相对超越性，将证明留待另刊。Formal Conjectures 作者团队记录现代问句和 Lean 陈述。",
+    "revision": "7c95564c152599db24f3bbb1c526c17e681ab9d0",
+    "sha256": "f8ac8b6a1a567875d11ef15906195b757ff9e935d176328cccc9846c4f60545e"
+  },
+  "source_digest": "f8ac8b6a1a567875d11ef15906195b757ff9e935d176328cccc9846c4f60545e",
+  "sources": {
+    "README.md": {
+      "sha256": "f8ac8b6a1a567875d11ef15906195b757ff9e935d176328cccc9846c4f60545e"
+    }
+  },
+  "target": {
+    "lean": "import Mathlib\n\ndef wishpool_target_prop : Prop := (\nAlgebraicIndependent ℚ ![Real.exp 1, Real.pi]\n)\n",
+    "state": "preparing",
+    "target_digest": "b721bb849d986b8f058726cdd04c5ecfe39779d269496da3e9a5b184f5e0b0f3"
+  },
+  "target_id": "proposition"
+}
