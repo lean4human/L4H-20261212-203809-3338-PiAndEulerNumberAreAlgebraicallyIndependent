@@ -1,0 +1,61 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "Nonzero constant polynomials and polynomials depending on only one variable are within the quantifier. The zero polynomial evaluates to zero.",
+      "clause": "statement-en",
+      "conclusion": "Triviality of the kernel is equivalent to nonvanishing on every nonzero polynomial. If two evaluations agree, their difference lies in the kernel.",
+      "definitions": "Mathlib defines algebraic independence as injectivity of polynomial evaluation. Its algebraicIndependent_iff characterization says that a polynomial evaluating to zero must itself be zero.",
+      "dependencies": "Pinned Mathlib at 0df444a360eaa60ab8c11dca51a86af692955474 gives the definition and zero-kernel characterization in AlgebraicIndependent/Defs.lean at lines 51 through 66.",
+      "hypotheses": "The comparison fixes pi and e and uses rational coefficients throughout. The target has no conditional assumptions.",
+      "nonvacuity": "For example, the polynomial one is a nonzero element within the quantifier and its value is one.",
+      "quantifiers": "Every nonzero element of the two-variable polynomial ring over the rationals is quantified, with no degree bound.",
+      "scope_and_credit": "The question is the one in the Formal Conjectures declaration Irrational.algebraicIndependent_e_pi at lines 40 through 44. Gel’fond's 1934 note gives the historical claim.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Swapping variables also preserves constants, polynomials in one variable and arbitrary mixed monomials.",
+      "clause": "statement-zh",
+      "conclusion": "Evaluating P at pi and e gives the same value as evaluating P with its variables swapped at e and pi. The equivalence holds for a proof or a disproof.",
+      "definitions": "The frozen Lean vector has indices in Fin 2. At those indices, the values are e and pi, in that order.",
+      "dependencies": "Pinned Mathlib also gives algebraicIndependent_equiv in AlgebraicIndependent/Defs.lean at lines 98 through 101, which expresses invariance under reindexing.",
+      "hypotheses": "Substituting Y for X and X for Y is an involutive automorphism over the rationals. It preserves nonzero polynomials and all coefficient choices.",
+      "nonvacuity": "A relation in either order yields a vanishing nonzero polynomial in the other order by the same swap.",
+      "quantifiers": "The Chinese question quantifies over every nonzero rational polynomial in X and Y. Coefficients may be any rational numbers and only finitely many are nonzero in each polynomial.",
+      "scope_and_credit": "Waldschmidt states the nonvanishing criterion on slide 5 and identifies the question for pi and e on slide 47.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "A nonzero rational constant maps to a nonzero real value and then to a nonzero complex value. The same inclusion preserves the zero constant.",
+      "clause": "evaluation-en",
+      "conclusion": "Complex evaluation with rational coefficients is the image of real evaluation under this inclusion. It vanishes exactly when the real evaluation vanishes.",
+      "definitions": "Real.pi is the circle constant. Real.exp 1 is the real exponential at one. The rational algebra structure uses the usual embedding into the reals.",
+      "dependencies": "The complex comparison uses only preservation of coefficients, addition and multiplication under the inclusion, together with injectivity.",
+      "hypotheses": "The real-to-complex inclusion is an injective ring homomorphism and commutes with the rational inclusions. Both real constants are identified with their complex images.",
+      "nonvacuity": "The real evaluation is defined for every rational polynomial. The inclusion into the complex field adds no condition on which polynomials may be evaluated.",
+      "quantifiers": "The constants are fixed values and the rational inclusion is applied to each coefficient of every polynomial.",
+      "scope_and_credit": "Waldschmidt formulates the general definition for complex values on slide 5. The two constants of this question lie in the real subfield.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The coefficient field remains the rationals in the frozen question. If arbitrary real or complex coefficients were allowed, the polynomial X minus pi would be a nonzero vanishing polynomial.",
+      "clause": "evaluation-zh",
+      "conclusion": "Clearing denominators preserves both nonzeroness and vanishing. The Galois product has rational coefficients, is nonzero and vanishes because the original polynomial is one factor.",
+      "definitions": "The meanings of pi and the exponential at one agree with Real.pi and Real.exp 1. The map into the reals is the ordinary rational field inclusion.",
+      "dependencies": "The denominator argument uses finite support. The conjugate-product argument uses characteristic zero, a finite normal closure of the coefficient field, and the polynomial ring being a domain.",
+      "hypotheses": "For a historical integer formulation, multiply a rational polynomial by a common denominator of its finitely many coefficients. For an algebraic-coefficient formulation, take a finite Galois extension containing the coefficients and multiply all coefficient conjugates.",
+      "nonvacuity": "The usual rational inclusion sends one to one. Nonzero scalar multiplication and multiplication of nonzero polynomials in a polynomial ring over a field preserve nonzeroness.",
+      "quantifiers": "The Chinese assumptions specify real evaluation for every rational coefficient in the two-variable question.",
+      "scope_and_credit": "Gel’fond uses integer coefficients on page 259. Waldschmidt explains the algebraic-coefficient comparison by conjugation on slide 5.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "60ed414dc4a780af9675f259bb4c2a7efe02e5def48bfbaba5a20ed6df66eea2",
+  "repository": "lean4human/L4H-20261212-203809-3338-PiAndEulerNumberAreAlgebraicallyIndependent",
+  "reviewer_operation": "site-review-e32l9IGcgjbAhln1G0oszP-CEH7my2j0V3OVQxo_-Fo",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "Formal Conjectures asks the exact question in Irrational at lines 40 through 44 of commit 9bc65daced6ad17f08f3fada894af359ce75c38b. The declaration uses the real exponential at one and the real circle constant over the rationals. The frozen Lean body names those same constants explicitly. On page 259 of the note dated 23 July 1934, Gel’fond names the relative transcendence of e and pi as a special case of Theorem I. The closing paragraph defers the demonstration. The historical theorem uses integer coefficients and complex logarithms. A rational relation can be multiplied by one common denominator to produce a nonzero integer relation, and every integer relation is rational. The exponential at one is e and a logarithm of minus one is i times pi. The two singleton families in this specialization each consist of a nonzero element. A rational relation in e and pi would also give a rational relation in e and i times pi. Substitute minus i times the second variable in the polynomial, then multiply by the polynomial obtained by conjugating its coefficients. The product is nonzero, has rational coefficients and vanishes at e and i times pi. Waldschmidt's slide 5 defines algebraic independence by the absence of a nonzero vanishing polynomial, and slide 47 lists the pair pi and e as open. Slide 30 gives the implication from Schanuel's conjecture. The alternatives on slide 44 and the triple containing the exponential at pi on slide 46 leave the question for pi and e open. Both frozen languages express the full two-variable question. The injective real-to-complex map preserves and reflects vanishing with the coefficients fixed.",
+  "source_digest": "f8ac8b6a1a567875d11ef15906195b757ff9e935d176328cccc9846c4f60545e",
+  "target_id": "proposition"
+}
